@@ -1,0 +1,25 @@
+[project]
+name = "vrp-solver"
+version = "0.1.0"
+description = "Vehicle Routing Problem Solver"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+    "vrplib @ git+https://gitlab.derenty.net/cesi-a3/algorithmique-et-optimisation-combinatoire/vrplib.git@master",
+    "ortools",
+    "tqdm",
+    "seaborn"
+]
+
+[project.optional-dependencies]
+notebook = [
+    "ipywidgets~=8.1.7",
+    "ipython~=9.5.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src.solver"]
